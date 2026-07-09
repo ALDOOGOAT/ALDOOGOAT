@@ -20,32 +20,44 @@
 
 <br/>
 
-## 🛠️ Mi Stack Tecnológico
+## 🛠️ Mi Stack Tecnológico & Skills
 
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,tailwind,java,spring,postgres,swift,apple,docker,git&perline=9" alt="Skills" />
-  </a>
-</div>
-<br/>
-
-**Frontend:**  
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Backend & Base de Datos:**  
+**Lenguajes de Programación:**  
+![Swift](https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 
 **Desarrollo Móvil (iOS):**  
-![Swift](https://img.shields.io/badge/Swift-F54A2A?style=for-the-badge&logo=swift&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=ios&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=for-the-badge&logo=swift&logoColor=white)
+![SwiftData](https://img.shields.io/badge/SwiftData-000000?style=for-the-badge&logo=apple&logoColor=white)
 
-**IA & Herramientas:**  
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+**Backend & Arquitectura:**  
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![APIs REST](https://img.shields.io/badge/APIs%20REST-FF4B4B?style=for-the-badge&logo=json&logoColor=white)
+![Patrones de Diseño](https://img.shields.io/badge/Patrones%20de%20Diseño-8E75B2?style=for-the-badge&logo=blueprint&logoColor=white)
+
+**Desarrollo Web & Frontend:**  
+![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+**Sistemas Embebidos & Hardware:**  
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
+![Circuitos Digitales](https://img.shields.io/badge/Circuitos%20Digitales-4B5563?style=for-the-badge&logo=microchip&logoColor=white)
+![Firmware](https://img.shields.io/badge/Firmware-000000?style=for-the-badge&logo=linux&logoColor=white)
+
+**Herramientas & Entornos:**  
 ![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-1575F9?style=for-the-badge&logo=xcode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 <br/>
 
@@ -85,8 +97,8 @@
 ## 📊 Mis Estadísticas en GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ALDOOGOAT&show_icons=true&hide_border=true&title_color=DC2626&icon_color=06B6D4&bg_color=020617&text_color=F8FAFC&theme=transparent" alt="Stats de Aldo" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALDOOGOAT&layout=compact&hide_border=true&title_color=DC2626&icon_color=06B6D4&bg_color=020617&text_color=F8FAFC&theme=transparent" alt="Lenguajes principales" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ALDOOGOAT&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats de Aldo" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ALDOOGOAT&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes principales" />
 </div>
 
 <!-- Oculto: Descomenta esto si quieres mostrar tu racha (Streak) -->

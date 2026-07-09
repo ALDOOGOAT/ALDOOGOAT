@@ -63,6 +63,23 @@
 - 🔐 **Seguridad Nativa:** Bloqueo biométrico integrado (FaceID / TouchID).
 - 🏗️ **Arquitectura:** Swift, SwiftUI y SwiftData.
 
+### 💼 [ConectaYa](https://github.com/ALDOOGOAT/ConectaYa)
+> **Mercado integral de servicios Bilingüe (Estilo Fiverr/Upwork).**
+- 🛍️ **Marketplace Completo:** Búsqueda, filtros por categorías, tarifas, calificaciones y perfiles de trabajadores detallados.
+- 💳 **Pagos Seguros:** Integración nativa con Stripe para el procesamiento de reservas y comisiones.
+- 🏗️ **Arquitectura:** React 19, Tailwind CSS, FastAPI (Python) y MongoDB con autenticación JWT segura.
+
+### 🍞 [OrdenPerfecta](https://github.com/ALDOOGOAT/OrdenPerfecta)
+> **Copiloto impulsado por IA para la optimización de ventas y reducción de mermas.**
+- 🧠 **IA 100% On-Device:** Motor predictivo local sin APIs externas. Usa `Vision OCR` para leer anaqueles y `Speech Recognition` para comandos de voz.
+- 📊 **Cálculo de "Orden Perfecta":** Algoritmo inteligente basado en demanda histórica, caducidad (regla PEPS) y detección de huecos.
+- 🏗️ **Arquitectura Offline-First:** SwiftUI nativo y SwiftData asegurando operatividad total sin conexión a internet.
+
+### 🎓 [Bootcamp Git & GitHub para iOS](https://github.com/ALDOOGOAT/curso-git-bootcamp)
+> **Repositorio educativo para dominar flujos de trabajo profesionales en equipo.**
+- 🧑‍🏫 **Práctica Realista:** Laboratorios controlados para hacer Forks, Pull Requests y resolución de conflictos.
+- 🍏 **Entorno Nativo:** Integrado directamente en proyectos ejecutables con `Swift Package Manager` y Xcode.
+
 <br/>
 
 ## 📊 Mis Estadísticas en GitHub
